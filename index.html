@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPlatform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">EduPlatform</h1>
+            <p class="subtitle">Сучасна платформа для онлайн-навчання</p>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <div class="container nav-container">
+            <a href="#about">Про платформу</a>
+            <a href="#courses">Курси</a>
+            <a href="#features">Можливості</a>
+            <a href="#contacts">Контакти</a>
+        </div>
+    </nav>
+
+    <main class="main">
+        <section class="hero reveal">
+            <div class="container">
+                <h2>Навчайся зручно будь-де</h2>
+                <p>
+                    EduPlatform допомагає студентам отримувати знання онлайн,
+                    проходити курси, переглядати матеріали та вдосконалювати навички
+                    в одному сучасному середовищі.
+                </p>
+                <button class="btn" id="startLearningBtn">Почати навчання</button>
+            </div>
+        </section>
+
+        <section id="about" class="content-section reveal">
+            <div class="container">
+                <h2>Про платформу</h2>
+                <p class="section-text">
+                    EduPlatform — це сучасна освітня платформа для студентів, яка дозволяє
+                    навчатись у зручному форматі, отримувати доступ до курсів, виконувати
+                    завдання та слідкувати за власним прогресом. Інтерфейс платформи
+                    адаптований до смартфонів, планшетів і комп’ютерів, що забезпечує
+                    комфортне користування на будь-якому пристрої.
+                </p>
+            </div>
+        </section>
+
+        <section class="promo-banner reveal">
+            <div class="container">
+                <p class="promo-text">
+                    Приєднуйтесь до EduPlatform вже сьогодні та відкрийте для себе
+                    сучасні курси, інтерактивне навчання та зручний доступ до знань 24/7.
+                </p>
+            </div>
+        </section>
+
+        <section id="courses" class="cards-section reveal">
+            <div class="container">
+                <h2>Популярні курси</h2>
+                <div class="cards">
+                    <article class="card">
+                        <h3>HTML та CSS</h3>
+                        <p>
+                            Вивчайте структуру веб-сторінок, семантичну розмітку,
+                            стилізацію елементів, адаптивний дизайн та побудову
+                            сучасних інтерфейсів.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>JavaScript</h3>
+                        <p>
+                            Опановуйте інтерактивність сайту, роботу з подіями,
+                            взаємодію з DOM, базову логіку програмування та
+                            динамічне оновлення інтерфейсу.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>UI/UX дизайн</h3>
+                        <p>
+                            Дізнайтеся, як створювати зручні, зрозумілі та привабливі
+                            інтерфейси, які покращують досвід користувача
+                            та роблять продукт ефективнішим.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="content-section reveal">
+            <div class="container">
+                <h2>Можливості платформи</h2>
+                <ul class="feature-list">
+                    <li>Цілодобовий доступ до навчальних курсів і матеріалів у будь-який час.</li>
+                    <li>Зручний перегляд уроків, завдань і лекцій зі смартфона, планшета або комп’ютера.</li>
+                    <li>Проста та зрозуміла навігація між розділами, курсами і навчальними модулями.</li>
+                    <li>Сучасний адаптивний інтерфейс, який коректно працює на різних пристроях.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contacts" class="contact-section reveal">
+            <div class="container">
+                <h2>Форма зворотного зв’язку</h2>
+
+                <form id="feedbackForm" class="feedback-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Ім’я</label>
+                        <input type="text" id="name" name="name" placeholder="Введіть ваше ім’я">
+                        <small class="error-message" id="nameError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="text" id="email" name="email" placeholder="example@gmail.com">
+                        <small class="error-message" id="emailError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Повідомлення</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Напишіть ваше повідомлення"></textarea>
+                        <div class="message-meta">
+                            <small class="error-message" id="messageError"></small>
+                            <small class="char-counter" id="charCounter">0 / 200</small>
+                        </div>
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="btn">Відправити</button>
+                        <button type="button" class="secondary-btn" id="clearBtn">Очистити</button>
+                    </div>
+                </form>
+
+                <p id="successMessage" class="success-message"></p>
+            </div>
+        </section>
+
+        <section class="applications-section reveal">
+            <div class="container">
+                <h2>Нові заявки</h2>
+                <ul id="applicationList" class="application-list">
+                    <li class="empty-state">Поки що заявок немає.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 EduPlatform. Всі права захищені.</p>
+            <p>Email: support@eduplatform.ua</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
